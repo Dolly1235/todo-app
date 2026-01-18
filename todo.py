@@ -3,7 +3,8 @@ tasks = []
 while True:
     print("\n1.Add Task")
     print("2.View Tasks")
-    print("3.Exit")
+    print("3.Delete Task")
+    print("4.Exit")
     
     choice=input("Enter your choice : ")
     
@@ -18,6 +19,14 @@ while True:
             print(i,task)
             
     elif choice =="3":
+        num=int(input("Enter task number u want to delete:"))
+        if 1<= num <=len(tasks):
+            tasks.pop(num -1)
+            print("Task deleted")
+        else:
+            print("Invalid number")
+            
+    elif choice =="4":
         print("Bye!")
         break
     
